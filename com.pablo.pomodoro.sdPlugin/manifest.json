@@ -1,0 +1,28 @@
+{
+  "Name": "Pomodoro Timer",
+  "Author": "Pablo Ventura",
+  "Version": "1.0.0",
+  "Category": "Productivity",
+  "Icon": "assets/pomodoro",
+  "OS": [
+    {
+      "Platform": "linux"
+    }
+  ],
+  "CodePath": "plugin/main.py",
+  "CodePathLin": "plugin/main.py",
+  "Actions": [
+    {
+      "UUID": "com.pablo.pomodoro.control",
+      "Name": "Pomodoro Control",
+      "Icon": "assets/pomodoro",
+      "Tooltip": "Controla GNOME Pomodoro desde OpenDeck",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "assets/pomodoro"
+        }
+      ]
+    }
+  ]
+}

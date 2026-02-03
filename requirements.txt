@@ -1,0 +1,8 @@
+# Este plugin usa solo librerías estándar de Python
+# No se requieren dependencias externas adicionales
+
+# Requisito externo necesario:
+# pomodoro-shell-cli debe estar instalado globalmente:
+# pipx install pomodoro-shell-cli
+# o
+# pip install pomodoro-shell-cli

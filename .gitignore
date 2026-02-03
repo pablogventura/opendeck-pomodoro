@@ -1,0 +1,55 @@
+# Archivos de distribución/build
+*.streamDeckPlugin
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+/tmp/opendeck-pomodoro.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.backup
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de prueba/extracción
+test_plugin_extract/
+/tmp/test_plugin_extract/
+
+# Archivos de instalación local (no versionar)
+.installed
+
+# Archivos de configuración local
+*.local
+.env
+.env.local
